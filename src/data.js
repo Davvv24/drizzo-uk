@@ -15,7 +15,7 @@ export const projects = [
   {
     name: 'Liquid crystal phase separation',
     url: 'https://github.com/GNegroLab/LC-Phase-separation',
-    type: 'Senior Honours project',
+    type: 'Senior Honours Project - Python / C',
     description: 'I used 3D lattice Boltzmann simulations to study how interfacial tension and elasticity affect the growth of isotropic and nematic regions in a liquid crystal mixture.',
   },
   {
