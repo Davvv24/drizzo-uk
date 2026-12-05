@@ -22,7 +22,7 @@ export const projects = [
     name: 'Orbits',
     url: 'https://github.com/Davvv24/Orbits',
     type: 'Python',
-    description: 'A Python package for simulating planetary orbits in the solar system.',
+    description: 'A Python package for simulating planetary orbits in the solar system. Install it with pip install orbitz.',
   },
   {
     name: 'Bluetooth lamp',
