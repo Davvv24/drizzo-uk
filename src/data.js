@@ -39,8 +39,8 @@ export const projects = [
   {
     name: 'HackTheBurgh XIII (2026)',
     url: 'https://github.com/Davvv24/HTB-2026',
-    type: 'Team project',
-    description: 'Our work on the Bank of Scotland challenge at HackTheBurgh XIII.',
+    type: 'Team project - Python / JavaScript',
+    description: 'We built Grid Advisor for the Bank of Scotland challenge. It uses electricity price and carbon intensity forecasts to help households choose when to run appliances.',
   },
 ];
 
