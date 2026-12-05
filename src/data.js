@@ -46,7 +46,7 @@ export const projects = [
 
 export const experience = [
   {
-    title: 'Physics - Edinburgh',
+    title: 'Physics - University of Edinburgh',
     description: 'Studying for an MPhys, with an interest in computational physics.',
   },
   {
