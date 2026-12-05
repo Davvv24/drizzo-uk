@@ -13,6 +13,12 @@ export const projects = [
     description: 'A prototype for testing active rocket stabilisation, with canard controls, simplified aerodynamics and flight logging. Part of my simulation work with Endeavour.',
   },
   {
+    name: 'Liquid crystal phase separation',
+    url: 'https://github.com/GNegroLab/LC-Phase-separation',
+    type: 'Senior Honours project',
+    description: 'I used 3D lattice Boltzmann simulations to study how interfacial tension and elasticity affect the growth of isotropic and nematic regions in a liquid crystal mixture.',
+  },
+  {
     name: 'Orbits',
     url: 'https://github.com/Davvv24/Orbits',
     type: 'Python',
